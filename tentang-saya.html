@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tentang Saya</title>
+
+<!-- Tailwind -->
+<link href="https://unpkg.com/tailwindcss@^2/dist/tailwind.min.css" rel="stylesheet">
+
+<!-- AOS -->
+<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css"/>
+
+<!-- Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* animasi menu */
+.nav-link {
+    position: relative;
+    transition: 0.3s;
+}
+.nav-link:hover {
+    color: #f59e0b;
+}
+.nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #f59e0b;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+.nav-link:hover::after {
+    width: 100%;
+}
+</style>
+</head>
+
+<body class="bg-cream antialiased">
+
+<!-- NAVBAR (SAMA KAYAK HALAMAN UTAMA) -->
+<div class="w-full text-gray-700 bg-cream">
+    <div class="flex flex-col max-w-screen-xl px-8 mx-auto md:items-center md:justify-between md:flex-row">
+
+        <div class="flex flex-row items-center justify-between py-6">
+            <h1 class="font-bold text-xl">Skilline</h1>
+        </div>
+
+        <nav class="flex flex-col md:flex-row md:items-center">
+            <a href="index.html" class="nav-link px-4 py-2 text-sm md:ml-4">Home</a>
+            <a href="pendidikan.html" class="nav-link px-4 py-2 text-sm md:ml-4">Pendidikan</a>
+            <a href="tentang-saya.html" class="nav-link px-4 py-2 text-sm md:ml-4 font-semibold text-yellow-500">Tentang Saya</a>
+        </nav>
+    </div>
+</div>
+
+<!-- HERO SECTION -->
+<div class="max-w-screen-xl mx-auto px-8 mt-10 flex flex-col lg:flex-row items-center">
+
+    <!-- FOTO -->
+    <div class="lg:w-1/2" data-aos="fade-right">
+        <img src="img/fotoku.png" class="rounded-2xl shadow-lg w-3/4 mx-auto">
+    </div>
+
+    <!-- TEKS -->
+    <div class="lg:w-1/2 mt-10 lg:mt-0" data-aos="fade-left">
+        <h1 class="text-5xl font-bold mb-5">
+            Tentang <span class="text-yellow-500">Saya</span>
+        </h1>
+
+        <p class="text-gray-600 mb-4">
+            Saya adalah mahasiswa Sistem Informasi yang memiliki minat besar dalam bidang teknologi, khususnya dalam pengembangan website dan aplikasi.
+        </p>
+
+        <p class="text-gray-600 mb-4">
+            Saya aktif mengikuti kegiatan kampus maupun eksternal untuk mengembangkan kemampuan, baik secara teknis maupun dalam kerja sama tim.
+        </p>
+
+        <p class="text-gray-600 mb-6">
+            Website ini menjadi tempat saya mendokumentasikan perjalanan belajar dalam membangun sistem yang fungsional dan menarik.
+        </p>
+
+        <a href="index.html"
+           class="bg-yellow-500 text-white px-8 py-3 rounded-full transform transition hover:scale-110">
+           Kembali ke Beranda
+        </a>
+    </div>
+</div>
+
+	<!-- PORTOFOLIO -->
+	<div class="max-w-6xl mx-auto px-10 mt-20" data-aos="fade-up">
+		<h2 class="text-2xl font-bold mb-10 text-center">
+			Hasil <span class="text-yellow-500">Karya Saya</span></h2>
+
+		<div class="grid md:grid-cols-3 gap-6">
+
+			<!-- Tugas 2 -->
+			<div class="bg-white p-5 rounded-xl shadow hover:scale-105 transform transition">
+				<img src="img/project1.png" class="rounded-lg mb-4" alt="">
+				<h3 class="font-bold text-lg">Tugas 2</h3>
+				<p class="text-gray-500 text-sm mb-3">Website latihan HTML dasar</p>
+                <button onclick="showModal('tugas2')" class="text-yellow-500 font-semibold underline">Lihat Website →</button>
+			</div>
+
+			<!-- Web Portofolio -->
+			<div class="bg-white p-5 rounded-xl shadow hover:scale-105 transform transition">
+				<img src="img/project2.png" class="rounded-lg mb-4" alt="">
+				<h3 class="font-bold text-lg">Web Portofolio</h3>
+				<p class="text-gray-500 text-sm mb-3">Website portofolio pribadi</p>
+                <button onclick="showModal('portofolio')" class="text-yellow-500 font-semibold underline">Lihat Website →</button>
+			</div>
+
+			<!-- Kalkulator -->
+			<div class="bg-white p-5 rounded-xl shadow hover:scale-105 transform transition">
+				<img src="img/project3.png" class="rounded-lg mb-4" alt="">
+				<h3 class="font-bold text-lg">Kalkulator</h3>
+				<p class="text-gray-500 text-sm mb-3">Aplikasi kalkulator sederhana</p>
+                <button onclick="showModal('kalkulator')" class="text-yellow-500 font-semibold underline">Lihat Website →</button>
+			</div>
+
+			<!-- Website Nadia Harefa -->
+			<div class="bg-white p-5 rounded-xl shadow hover:scale-105 transform transition">
+				<img src="img/project4.png" class="rounded-lg mb-4" alt="">
+				<h3 class="font-bold text-lg">Website Nadia Harefa</h3>
+				<p class="text-gray-500 text-sm mb-3">Website lengkap dengan berbagai halaman</p>
+                <button onclick="showModal('nadia')" class="text-yellow-500 font-semibold underline">Lihat Website →</button>
+			</div>
+
+<!-- MODAL PROJECT -->
+<div id="projectModal" style="display:none; position:fixed; z-index:9999; left:0; top:0; width:100vw; height:100vh; background:rgba(0,0,0,0.6);">
+  <div style="background:#fff; max-width:900px; margin:5vh auto; border-radius:16px; box-shadow:0 8px 32px rgba(0,0,0,0.2); position:relative; padding:32px; min-height:60vh;">
+    <button onclick="closeModal()" style="position:absolute; top:16px; right:24px; font-size:2rem; color:#333;">&times;</button>
+    <div id="modalContent">
+      <!-- Konten project akan dimunculkan di sini -->
+    </div>
+  </div>
+</div>
+
+<script>
+function showModal(project) {
+  var modal = document.getElementById('projectModal');
+  var content = document.getElementById('modalContent');
+  if (project === 'tugas2') {
+    content.innerHTML = `<iframe src='Tugas 2/form_pendaftaran.html' style='width:100%;height:60vh;border:none;'></iframe>`;
+  } else if (project === 'portofolio') {
+    content.innerHTML = `<iframe src='Tugas_webPortofolio/Web Profil.html' style='width:100%;height:60vh;border:none;'></iframe>`;
+  } else if (project === 'kalkulator') {
+    content.innerHTML = `<iframe src='kalkulator.html' style='width:100%;height:60vh;border:none;'></iframe>`;
+  } else if (project === 'nadia') {
+    content.innerHTML = `<iframe src='2024010147_NadiaHarefa/index.html' style='width:100%;height:60vh;border:none;'></iframe>`;
+  } else if (project === 'skilline') {
+    content.innerHTML = `<iframe src='index.html' style='width:100%;height:60vh;border:none;'></iframe>`;
+  }
+  modal.style.display = 'block';
+}
+function closeModal() {
+  document.getElementById('projectModal').style.display = 'none';
+  document.getElementById('modalContent').innerHTML = '';
+}
+</script>
+	</div>
+
+<!-- AOS -->
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+AOS.init();
+</script>
+
+</body>
+</html>

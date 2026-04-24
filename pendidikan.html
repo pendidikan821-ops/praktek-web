@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pendidikan</title>
+
+<!-- Tailwind -->
+<link href="https://unpkg.com/tailwindcss@^2/dist/tailwind.min.css" rel="stylesheet">
+
+<!-- AOS -->
+<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css"/>
+
+<!-- Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* navbar animasi */
+.nav-link {
+    position: relative;
+    transition: 0.3s;
+}
+.nav-link:hover {
+    color: #f59e0b;
+}
+.nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #f59e0b;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+.nav-link:hover::after {
+    width: 100%;
+}
+</style>
+</head>
+
+<body class="bg-cream">
+
+<!-- NAVBAR -->
+<div class="w-full text-gray-700 bg-cream">
+    <div class="flex flex-col max-w-screen-xl px-8 mx-auto md:flex-row md:items-center md:justify-between">
+        <h1 class="font-bold text-xl py-6">Skilline</h1>
+
+        <nav class="flex md:flex-row flex-col">
+            <a href="index.html" class="nav-link px-4 py-2 text-sm md:ml-4">Home</a>
+            <a href="pendidikan.html" class="nav-link px-4 py-2 text-sm md:ml-4 text-yellow-500 font-semibold">Pendidikan</a>
+            <a href="tentang-saya.html" class="nav-link px-4 py-2 text-sm md:ml-4">Tentang Saya</a>
+        </nav>
+    </div>
+</div>
+
+<!-- JUDUL -->
+<div class="text-center mt-10" data-aos="fade-down">
+    <h1 class="text-4xl font-bold">
+        Perjalanan <span class="text-yellow-500">Pendidikan</span>
+    </h1>
+    <p class="text-gray-500 mt-2">Tentang saya, dosen, dan kampus saya</p>
+</div>
+
+<!-- PROFIL KAMU -->
+<div class="max-w-screen-xl mx-auto px-8 mt-16 flex flex-col lg:flex-row items-center">
+
+    <div class="lg:w-1/2" data-aos="fade-right">
+        <img src="img/fotoku.png" class="rounded-xl shadow w-3/4 mx-auto">
+    </div>
+
+    <div class="lg:w-1/2 mt-10 lg:mt-0" data-aos="fade-left">
+        <h2 class="text-2xl font-bold mb-4">Tentang Saya</h2>
+
+        <p class="text-gray-600 mb-3">
+            Nama saya Nadia Harefa.
+            lahir 30 Desember 2005, di desa yang bernama Lahusa di salah
+            satu kabupaten nias selatan. Saya adalah mahasiswa Sistem Informasi angkatan 2024
+            di STIKOM Yos Sudarso yang sedang mempelajari pemrograman website.
+        </p>
+
+        <p class="text-gray-600">
+            Dalam proses pembelajaran ini, saya mulai memahami dasar HTML, CSS, serta bagaimana membuat tampilan website yang menarik dan interaktif.
+        </p>
+    </div>
+</div>
+
+<!-- DOSEN -->
+<div class="max-w-screen-xl mx-auto px-8 mt-20 text-center" data-aos="fade-up">
+    <h2 class="text-3xl font-bold mb-10">
+        Dosen <span class="text-yellow-500">Pemrograman Website</span>
+    </h2>
+
+    <div class="bg-white p-8 rounded-xl shadow-lg max-w-md mx-auto">
+        <h3 class="font-bold text-xl">Ibu Endang Setyawati, M.Kom</h3>
+        <p class="text-gray-500 mb-3">Dosen Pemrograman Website</p>
+
+        <p class="text-gray-600 text-sm">
+            Beliau mengajarkan dasar-dasar pemrograman website serta membimbing dalam pembuatan project website.
+        </p>
+
+    </div>
+</div>
+
+<!-- KAMPUS -->
+<div class="max-w-screen-xl mx-auto px-8 mt-20" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-center mb-10">
+        Kampus <span class="text-yellow-500">Saya</span>
+    </h2>
+
+    <div class="flex flex-col lg:flex-row items-center">
+
+        <!-- FOTO KAMPUS -->
+        <div class="lg:w-1/2">
+            <img src="img/stikom.png" class="rounded-xl shadow-lg">
+        </div>
+
+        <!-- DESKRIPSI -->
+        <div class="lg:w-1/2 mt-10 lg:mt-0 lg:pl-10">
+            <h3 class="text-xl font-bold mb-3">STIKOM Yos Sudarso</h3>
+
+            <p class="text-gray-600">
+                STIKOM Yos Sudarso merupakan kampus yang berfokus pada bidang teknologi informasi dan komunikasi.
+                Di sini saya belajar berbagai materi seperti pemrograman, database, dan pengembangan sistem informasi.
+            </p>
+        </div>
+
+    </div>
+</div>
+
+
+        <!-- Skilline Landing Page -->
+        <div class="bg-white p-5 rounded-xl shadow hover:scale-105 transform transition">
+            <img src="img/project5.png" class="rounded-lg mb-4" alt="">
+            <h3 class="font-bold text-lg">Skilline Landing Page</h3>
+            <p class="text-gray-500 text-sm mb-3">Website landing page dengan Tailwind CSS</p>
+            <a href="index.html" target="_blank"
+               class="text-yellow-500 font-semibold">Lihat Website →</a>
+        </div>
+
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="mt-20 py-10 text-center text-gray-500">
+    <p>© 2026 Website Belajar Nadia</p>
+</footer>
+
+<!-- AOS -->
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+AOS.init();
+</script>
+
+</body>
+</html>
